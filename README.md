@@ -51,8 +51,6 @@ GitHub • PowerShell • Windows Terminal • Raspberry Pi
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=P-Manideep\&theme=shadow_red\&hide_border=true\&include_all_commits=true\&count_private=false)
-
 ![](https://nirzak-streak-stats.vercel.app/?user=P-Manideep\&theme=shadow_red\&hide_border=true)
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=P-Manideep\&theme=shadow_red\&hide_border=true\&include_all_commits=true\&count_private=false\&layout=compact)

@@ -1,69 +1,36 @@
-# 👋 Hi, I'm Manideep
+# 👋 Hi, I'm Manideep Pothkan
 
-🎓 **BTech Graduate — Computer Science and Business Systems**
-💻 Python Developer | Backend APIs | Automation
-☁️ DevOps & Cloud Enthusiast
-🚀 Building real‑world projects to master scalable infrastructure and deployment
-
----
-
-## 💫 About Me
-
-* Hands‑on experience in **Python development**
-* Working with **AWS, Docker, and CI/CD pipelines (GitHub Actions)**
-* Built **data analytics & automation solutions** using Python, SQL, and Power BI
-* Actively learning **DevOps, Cloud, and Infrastructure Engineering** through project‑based practice
-* Interested in **DevOps, Cloud, and Software Engineering** fresher/junior roles
+🎓 B.Tech CSE (2025)  ·  Full Stack Developer  ·  Hyderabad, India  
+🔭 Currently deepening my React + FastAPI stack and shipping side projects  
+💼 Open to React / Full Stack / SDE roles in Hyderabad
 
 ---
 
-## 🌐 Connect With Me
+## 🛠 Stack I actually use
 
-* 🔗 LinkedIn: [https://www.linkedin.com/in/manideep-pothkan](https://www.linkedin.com/in/manideep-pothkan)
-* 📧 Email: [pothkanmanideep@gmail.com](mailto:pothkanmanideep@gmail.com)
-
----
-
-## 💻 Tech Stack
-
-**Languages & Scripting**
-C • Java • Python • JavaScript
-
-**Frontend**
-HTML5 • CSS3 • Angular • Next.js
-
-**Backend & Frameworks**
-Node.js • .NET • REST APIs
-
-**Cloud & DevOps**
-AWS • Docker • GitHub Actions • CI/CD
-
-**Databases**
-MySQL • MongoDB • Amazon DynamoDB
-
-**Data & Analytics**
-NumPy • Pandas • Matplotlib • Power BI
-
-**Tools & Platforms**
-GitHub • PowerShell • Windows Terminal • Raspberry Pi
+**Frontend** · React.js · JavaScript (ES6+) · TypeScript · Tailwind CSS · Vite  
+**Backend** · FastAPI · Node.js · Express.js · REST APIs · JWT  
+**Databases** · PostgreSQL · MySQL · MongoDB  
+**Cloud/DevOps** · AWS (EC2, S3) · Docker · GitHub Actions · CI/CD  
+**Data & ML** · Python · Pandas · NumPy · scikit-learn · Plotly
 
 ---
 
-## 📊 GitHub Stats
+## 🚀 Projects
 
-![](https://nirzak-streak-stats.vercel.app/?user=P-Manideep\&theme=shadow_red\&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=P-Manideep\&theme=shadow_red\&hide_border=true\&include_all_commits=true\&count_private=false\&layout=compact)
-
----
-
-## 🚀 Current Focus
-
-* Strengthening **DevOps fundamentals**
-* Building **production‑grade CI/CD pipelines**
-* Deploying **containerized applications** on cloud
-* Improving **system design & backend scalability**
+| Project | Stack | What it does |
+|---------|-------|--------------|
+| [AI Trading Platform](https://github.com/P-Manideep/ai-stock-trading-platform) | React · FastAPI · scikit-learn | Real-time simulator with ML buy/sell signals |
+| [Vidhya](https://github.com/P-Manideep) | React · Node.js · MySQL | Alumni networking platform — 500+ users |
+| [Synthetic Data Generator](https://github.com/P-Manideep/synthetic-data-generator) | Python · Streamlit | Generates 100K+ realistic ML training records |
+| [VerifyChain](https://github.com/P-Manideep/verifychain-platform) | TypeScript | Blockchain built from scratch |
+| [Decision Audit System](https://github.com/P-Manideep/decision-audit-system) | Python · FastAPI | Captures *why* an automated decision happened, not just what |
 
 ---
 
-⭐ *Open to collaborations, internships, and entry‑level opportunities.*
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-manideep--pothkan-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/manideep-pothkan)
+[![Email](https://img.shields.io/badge/Email-pothkanmanideep%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pothkanmanideep@gmail.com)
+
+*Open to Frontend / Full Stack / SDE roles in Hyderabad — on-site or hybrid*

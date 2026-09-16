@@ -1,36 +1,58 @@
-# 👋 Hi, I'm Manideep Pothkan
+# Manideep Pothkan
 
-🎓 B.Tech CSE (2025)  ·  Full Stack Developer  ·  Hyderabad, India  
-🔭 Currently deepening my React + FastAPI stack and shipping side projects  
-💼 Open to React / Full Stack / SDE roles in Hyderabad
+**Full Stack Developer | React · FastAPI · Node.js · Python**
 
----
+I’m a B.Tech Computer Science graduate based in Hyderabad, India, focused on building reliable, scalable web applications and practical software products.
 
-## 🛠 Stack I actually use
+I enjoy working across the stack — from designing responsive React interfaces and REST APIs to data modeling, authentication, automation, and deployment.
 
-**Frontend** · React.js · JavaScript (ES6+) · TypeScript · Tailwind CSS · Vite  
-**Backend** · FastAPI · Node.js · Express.js · REST APIs · JWT  
-**Databases** · PostgreSQL · MySQL · MongoDB  
-**Cloud/DevOps** · AWS (EC2, S3) · Docker · GitHub Actions · CI/CD  
-**Data & ML** · Python · Pandas · NumPy · scikit-learn · Plotly
+### Tech Stack
 
----
+**Languages:** Python · JavaScript · TypeScript · SQL  
+**Frontend:** React · Tailwind CSS · Vite  
+**Backend:** FastAPI · Node.js · Express.js · REST APIs · JWT  
+**Databases:** PostgreSQL · MySQL · MongoDB · SQLite  
+**Data & ML:** Pandas · NumPy · scikit-learn · Plotly  
+**Tools & DevOps:** Git · Docker · AWS · GitHub Actions · CI/CD
 
-## 🚀 Projects
+### Selected Projects
 
-| Project | Stack | What it does |
-|---------|-------|--------------|
-| [AI Trading Platform](https://github.com/P-Manideep/ai-stock-trading-platform) | React · FastAPI · scikit-learn | Real-time simulator with ML buy/sell signals |
-| [Vidhya](https://github.com/P-Manideep) | React · Node.js · MySQL | Alumni networking platform — 500+ users |
-| [Synthetic Data Generator](https://github.com/P-Manideep/synthetic-data-generator) | Python · Streamlit | Generates 100K+ realistic ML training records |
-| [VerifyChain](https://github.com/P-Manideep/verifychain-platform) | TypeScript | Blockchain built from scratch |
-| [Decision Audit System](https://github.com/P-Manideep/decision-audit-system) | Python · FastAPI | Captures *why* an automated decision happened, not just what |
+**[AI Stock Trading Platform](https://github.com/P-Manideep/ai-stock-trading-platform)**  
+React · FastAPI · Python · scikit-learn  
+A full-stack trading simulator with market data, technical indicators, portfolio analytics, and ML-based signals.
 
----
+**[VerifyChain](https://github.com/P-Manideep/verifychain-platform)**  
+TypeScript · React · FastAPI · SQLite/PostgreSQL  
+A blockchain-based document verification system using hashing, Proof of Work, authentication, and document integrity verification.
 
-## 📫 Connect
+**[Decision Audit System](https://github.com/P-Manideep/decision-audit-system)**  
+Python · FastAPI · MongoDB  
+An audit system designed to capture decision history, reasoning, and versioned changes for automated systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-manideep--pothkan-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/manideep-pothkan)
-[![Email](https://img.shields.io/badge/Email-pothkanmanideep%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pothkanmanideep@gmail.com)
+**[Synthetic Data Generator](https://github.com/P-Manideep/synthetic-data-generator)**  
+Python · Streamlit · Pandas · NumPy · scikit-learn  
+An interactive tool for generating synthetic datasets with configurable schemas, distributions, constraints, validation, and visualization.
 
-*Open to Frontend / Full Stack / SDE roles in Hyderabad — on-site or hybrid*
+**Vidhya — Student & Alumni Platform**  
+React · Node.js · Express · MySQL  
+A full-stack platform for student–alumni networking, mentorship, referrals, and job opportunities.
+
+### Experience
+
+**Python Developer Intern — ADVI Group of Companies**  
+*Jan 2025 – Jun 2025*
+
+Worked on Python-based simulation systems involving sensor data and vehicle behavior, while contributing to code reviews, testing, API documentation, and Git-based development workflows.
+
+### Currently
+
+- Building and improving full-stack applications
+- Deepening my React, FastAPI, and backend engineering skills
+- Exploring practical applications of AI and data-driven systems
+- Open to **Frontend, Full Stack, and SDE opportunities**
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/manideep-pothkan/) ·
+[Portfolio](https://p-manideep.github.io/portfolio/) ·
+[Email](mailto:pothkanmanideep@gmail.com)

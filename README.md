@@ -1,58 +1,38 @@
-# Manideep Pothkan
+# Hi, I'm Manideep Pothkan
 
-**Full Stack Developer | React · FastAPI · Node.js · Python**
+**Full-Stack Developer · React · TypeScript · FastAPI · Node.js · PostgreSQL**  
+📍 Hyderabad, India · 💼 Open to **Full-Stack, Backend & SDE Roles**
 
-I’m a B.Tech Computer Science graduate based in Hyderabad, India, focused on building reliable, scalable web applications and practical software products.
+I build and ship production web applications end to end — from database schema design and REST APIs to live cloud deployments on Vercel, Render, Neon, and Supabase. Previously a **Python Developer Intern at ADVI Group of Companies**, where I built autonomous-vehicle simulation modules in Agile sprints.
 
-I enjoy working across the stack — from designing responsive React interfaces and REST APIs to data modeling, authentication, automation, and deployment.
+[🌐 Live Portfolio](https://p-manideep.github.io/portfolio/) · [📄 Resume (PDF)](https://p-manideep.github.io/portfolio/Manideep-Pothkan-Resume.pdf) · [💼 LinkedIn](https://www.linkedin.com/in/manideep-pothkan/) · [✉️ Email](mailto:pothkanmanideep@gmail.com)
 
-### Tech Stack
+## Featured Live Projects
 
-**Languages:** Python · JavaScript · TypeScript · SQL  
-**Frontend:** React · Tailwind CSS · Vite  
-**Backend:** FastAPI · Node.js · Express.js · REST APIs · JWT  
-**Databases:** PostgreSQL · MySQL · MongoDB · SQLite  
-**Data & ML:** Pandas · NumPy · scikit-learn · Plotly  
-**Tools & DevOps:** Git · Docker · AWS · GitHub Actions · CI/CD
+| Project | Stack | What It Does | Links |
+| :--- | :--- | :--- | :--- |
+| **VerifyChain** | TypeScript, React 18, Tailwind, FastAPI, Neon PostgreSQL | Zero-knowledge document notarization using browser Web Crypto SHA-256 hashing, custom Proof-of-Work blockchain, immutable revocation blocks, and an interactive Tamper Simulator. | [Live App](https://verifychain-platform.vercel.app) · [Code](https://github.com/P-Manideep/verifychain-platform) · [API Docs](https://verifychain-platform.onrender.com/docs) |
+| **AI-Powered Stock Trading Platform** | React 18, Recharts, FastAPI, Neon PostgreSQL, yfinance | $10,000 paper trading simulator across 32 NASDAQ/NYSE stocks with live Yahoo Finance feeds, TTL caching, JWT/RBAC auth, Sharpe/volatility analytics, and RSI/MACD/Bollinger signals. | [Live App](https://ai-stock-trading-platform-ruby.vercel.app/) · [Code](https://github.com/P-Manideep/ai-stock-trading-platform) · [API Docs](https://ai-stock-trading-api.onrender.com/docs) |
+| **DokanPro** | React (Vite), Supabase (PostgreSQL) | Live wholesale commerce platform with an owner ledger dashboard, mobile-first customer ordering portal, AI image-to-order flow, and a trilingual (EN/HI/TE) real-time catalog. | [Live App](https://dokanpro.vercel.app/) |
+| **Synthetic Data Generator** | Python, Streamlit, Pandas, NumPy, Faker, Plotly | Generates 100K+ realistic ML training records across 4 business scenarios (E-commerce, Fraud, IoT, Churn) with custom distributions, CSV export, and Plotly quality dashboards. | [Live App](https://synthetic-data-generator-6utgy9n5mkwfn8pznpqcaq.streamlit.app/) · [Code](https://github.com/P-Manideep/synthetic-data-generator) |
 
-### Selected Projects
+## Experience
 
-**[AI Stock Trading Platform](https://github.com/P-Manideep/ai-stock-trading-platform)**  
-React · FastAPI · Python · scikit-learn  
-A full-stack trading simulator with market data, technical indicators, portfolio analytics, and ML-based signals.
+**Python Developer Intern — ADVI Group of Companies, Hyderabad** *(Jan 2025 – Jun 2025)*
+- Built Python simulation scripts for autonomous-vehicle systems, processing sensor data to model vehicle behavior for self-driving tests.
+- Delivered modular Python modules across Agile sprints; maintained Git peer code reviews, `pytest` unit tests, and API documentation.
 
-**[VerifyChain](https://github.com/P-Manideep/verifychain-platform)**  
-TypeScript · React · FastAPI · SQLite/PostgreSQL  
-A blockchain-based document verification system using hashing, Proof of Work, authentication, and document integrity verification.
+## Tech Stack
 
-**[Decision Audit System](https://github.com/P-Manideep/decision-audit-system)**  
-Python · FastAPI · MongoDB  
-An audit system designed to capture decision history, reasoning, and versioned changes for automated systems.
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Frontend:** React 18, Vite, Tailwind CSS, Recharts, Material-UI
+- **Backend:** FastAPI, SQLAlchemy, Node.js, Express.js, REST APIs, Web Crypto API, JWT/bcrypt, RBAC
+- **Databases:** PostgreSQL (Neon, Supabase), MongoDB, MySQL, SQLite
+- **Data & ML:** Pandas, NumPy, scikit-learn, Plotly, Streamlit, Faker, yfinance
+- **Cloud & Tools:** Git, Docker, Vercel, Render, pytest
 
-**[Synthetic Data Generator](https://github.com/P-Manideep/synthetic-data-generator)**  
-Python · Streamlit · Pandas · NumPy · scikit-learn  
-An interactive tool for generating synthetic datasets with configurable schemas, distributions, constraints, validation, and visualization.
+## Education & Certifications
 
-**Vidhya — Student & Alumni Platform**  
-React · Node.js · Express · MySQL  
-A full-stack platform for student–alumni networking, mentorship, referrals, and job opportunities.
+**B.Tech — Computer Science and Business Systems** · Vignana Bharathi Institute of Technology, Hyderabad *(2021 – 2025 · CGPA: 7.0)*
 
-### Experience
-
-**Python Developer Intern — ADVI Group of Companies**  
-*Jan 2025 – Jun 2025*
-
-Worked on Python-based simulation systems involving sensor data and vehicle behavior, while contributing to code reviews, testing, API documentation, and Git-based development workflows.
-
-### Currently
-
-- Building and improving full-stack applications
-- Deepening my React, FastAPI, and backend engineering skills
-- Exploring practical applications of AI and data-driven systems
-- Open to **Frontend, Full Stack, and SDE opportunities**
-
-### Connect
-
-[LinkedIn](https://www.linkedin.com/in/manideep-pothkan/) ·
-[Portfolio](https://p-manideep.github.io/portfolio/) ·
-[Email](mailto:pothkanmanideep@gmail.com)
+**Certifications:** AWS Academy Cloud Foundations · Google Data Analytics Professional Certificate · DSA using Java (Infosys) · Solutions Architecture Job Simulation (Forage) · Software Development (Datacom)
